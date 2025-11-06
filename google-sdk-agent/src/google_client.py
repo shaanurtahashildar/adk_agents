@@ -9,6 +9,7 @@ class GoogleClient:
 
     def send_request(self, request):
         # Send a request to the Google API
+        
         pass
 
     def get_response(self):
